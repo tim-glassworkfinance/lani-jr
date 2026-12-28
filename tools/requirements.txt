@@ -1,0 +1,5 @@
+sherpa-onnx==2.0.4
+soundfile==0.14.0
+librosa==1.1.0
+pypinyin==0.56.0
+numpy==2.5.3

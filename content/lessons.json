@@ -1,0 +1,323 @@
+{
+ "packs": [
+  {
+   "name": "Hello, hug me",
+   "moment": "He holds his arms out and waits. The bath bubbles only pop when she asks for the hug.",
+   "items": [
+    {"zh": "你好", "pinyin": "nǐhǎo", "en": "hello"},
+    {"zh": "抱抱", "pinyin": "bàobao", "en": "hug"},
+    {"zh": "便便", "pinyin": "biànbian", "en": "poop"},
+    {"zh": "我要抱抱", "pinyin": "wǒ yào bàobao", "en": "I want a hug", "kind": "sentence"}
+   ]
+  },
+  {
+   "name": "Hungry tummy",
+   "moment": "His tummy rumbles. Only the fruit she names lands in his paws.",
+   "items": [
+    {"zh": "苹果", "pinyin": "píngguǒ", "en": "apple"},
+    {"zh": "西瓜", "pinyin": "xīguā", "en": "watermelon"},
+    {"zh": "橘子", "pinyin": "júzi", "en": "tangerine"},
+    {"zh": "谢谢", "pinyin": "xièxie", "en": "thank you"},
+    {"zh": "我要苹果", "pinyin": "wǒ yào píngguǒ", "en": "I want an apple", "kind": "sentence"}
+   ]
+  },
+  {
+   "name": "Yes please, no thanks",
+   "moment": "He offers her silly things to eat, even poop. She says yes or no.",
+   "items": [
+    {"zh": "吃饭", "pinyin": "chīfàn", "en": "eat"},
+    {"zh": "喝水", "pinyin": "hē shuǐ", "en": "drink water"},
+    {"zh": "好吃", "pinyin": "hǎochī", "en": "yummy"},
+    {"zh": "不要", "pinyin": "búyào", "en": "don't want it"},
+    {"zh": "你要西瓜吗", "pinyin": "nǐ yào xīguā ma", "en": "Do you want watermelon?", "kind": "sentence"}
+   ]
+  },
+  {
+   "name": "Bath time",
+   "moment": "The water is too hot or too cold until she tells him.",
+   "items": [
+    {"zh": "洗澡", "pinyin": "xǐzǎo", "en": "take a bath"},
+    {"zh": "泡泡", "pinyin": "pàopao", "en": "bubbles"},
+    {"zh": "好热", "pinyin": "hǎo rè", "en": "so hot"},
+    {"zh": "好冷", "pinyin": "hǎo lěng", "en": "so cold"},
+    {"zh": "我要洗澡", "pinyin": "wǒ yào xǐzǎo", "en": "I want a bath", "kind": "sentence"}
+   ],
+   "story": {
+    "name": "The missing apple",
+    "lines": [
+     {"zh": "水豚要苹果。", "pinyin": "shuǐtún yào píngguǒ.", "en": "Capybara wants an apple."},
+     {"zh": "没有苹果。", "pinyin": "méiyǒu píngguǒ.", "en": "There are no apples."},
+     {"zh": "有西瓜！", "pinyin": "yǒu xīguā!", "en": "There's watermelon!"},
+     {"zh": "好吃！", "pinyin": "hǎochī!", "en": "Yummy!"}
+    ],
+    "questions": [
+     {
+      "ask": {"zh": "水豚要什么？", "pinyin": "shuǐtún yào shénme?", "en": "What does Capybara want?"},
+      "answer": {"zh": "苹果", "pinyin": "píngguǒ", "en": "apple"}
+     },
+     {
+      "ask": {"zh": "西瓜好吃吗？", "pinyin": "xīguā hǎochī ma?", "en": "Is the watermelon yummy?"},
+      "answer": {"zh": "好吃", "pinyin": "hǎochī", "en": "yummy"}
+     }
+    ]
+   }
+  },
+  {
+   "name": "Bedtime",
+   "moment": "He won't close his eyes until she says good night.",
+   "items": [
+    {"zh": "睡觉", "pinyin": "shuìjiào", "en": "sleep"},
+    {"zh": "晚安", "pinyin": "wǎn'ān", "en": "good night"},
+    {"zh": "再见", "pinyin": "zàijiàn", "en": "bye"},
+    {"zh": "起床", "pinyin": "qǐchuáng", "en": "get up"},
+    {"zh": "我要睡觉", "pinyin": "wǒ yào shuìjiào", "en": "I want to sleep", "kind": "sentence"}
+   ]
+  },
+  {
+   "name": "Show off",
+   "moment": "He asks what she can do, then copies her.",
+   "items": [
+    {"zh": "跳舞", "pinyin": "tiàowǔ", "en": "dance"},
+    {"zh": "唱歌", "pinyin": "chànggē", "en": "sing"},
+    {"zh": "勇敢", "pinyin": "yǒnggǎn", "en": "brave"},
+    {"zh": "你会跳舞吗", "pinyin": "nǐ huì tiàowǔ ma", "en": "Can you dance?", "kind": "sentence"},
+    {"zh": "我会唱歌", "pinyin": "wǒ huì chànggē", "en": "I can sing", "kind": "sentence"}
+   ]
+  },
+  {
+   "name": "How do you feel?",
+   "moment": "He makes a face and she names it.",
+   "items": [
+    {"zh": "开心", "pinyin": "kāixīn", "en": "happy"},
+    {"zh": "生气", "pinyin": "shēngqì", "en": "angry"},
+    {"zh": "难过", "pinyin": "nánguò", "en": "sad"},
+    {"zh": "你开心吗", "pinyin": "nǐ kāixīn ma", "en": "Are you happy?", "kind": "sentence"},
+    {"zh": "我很开心", "pinyin": "wǒ hěn kāixīn", "en": "I'm happy", "kind": "sentence"}
+   ]
+  },
+  {
+   "name": "Favorite colors",
+   "moment": "The bathwater turns the color she likes.",
+   "items": [
+    {"zh": "红色", "pinyin": "hóngsè", "en": "red"},
+    {"zh": "蓝色", "pinyin": "lánsè", "en": "blue"},
+    {"zh": "黄色", "pinyin": "huángsè", "en": "yellow"},
+    {"zh": "绿色", "pinyin": "lǜsè", "en": "green"},
+    {"zh": "我喜欢红色", "pinyin": "wǒ xǐhuan hóngsè", "en": "I like red", "kind": "sentence"},
+    {"zh": "你喜欢什么颜色", "pinyin": "nǐ xǐhuan shénme yánsè", "en": "What color do you like?", "kind": "sentence"}
+   ],
+   "story": {
+    "name": "The sad day",
+    "lines": [
+     {"zh": "水豚很难过。", "pinyin": "shuǐtún hěn nánguò.", "en": "Capybara is sad."},
+     {"zh": "你会跳舞吗？", "pinyin": "nǐ huì tiàowǔ ma?", "en": "Can you dance?"},
+     {"zh": "我会跳舞！", "pinyin": "wǒ huì tiàowǔ!", "en": "I can dance!"},
+     {"zh": "水豚很开心。", "pinyin": "shuǐtún hěn kāixīn.", "en": "Capybara is happy."}
+    ],
+    "questions": [
+     {
+      "ask": {"zh": "水豚会跳舞吗？", "pinyin": "shuǐtún huì tiàowǔ ma?", "en": "Can Capybara dance?"},
+      "answer": {"zh": "会", "pinyin": "huì", "en": "yes, he can"}
+     },
+     {
+      "ask": {"zh": "水豚开心吗？", "pinyin": "shuǐtún kāixīn ma?", "en": "Is Capybara happy?"},
+      "answer": {"zh": "很开心", "pinyin": "hěn kāixīn", "en": "very happy"}
+     }
+    ]
+   }
+  },
+  {
+   "name": "What's this?",
+   "moment": "A shadow hides behind the tub. She guesses who it is.",
+   "items": [
+    {"zh": "小狗", "pinyin": "xiǎogǒu", "en": "puppy"},
+    {"zh": "小猫", "pinyin": "xiǎomāo", "en": "kitty"},
+    {"zh": "兔子", "pinyin": "tùzi", "en": "bunny"},
+    {"zh": "小鸟", "pinyin": "xiǎoniǎo", "en": "little bird"},
+    {"zh": "这是什么", "pinyin": "zhè shì shénme", "en": "What's this?", "kind": "sentence"},
+    {"zh": "这是小狗", "pinyin": "zhè shì xiǎogǒu", "en": "This is a puppy", "kind": "sentence"}
+   ]
+  },
+  {
+   "name": "Who are you?",
+   "moment": "Pond friends visit, and everyone says who they are.",
+   "items": [
+    {"zh": "水豚", "pinyin": "shuǐtún", "en": "capybara"},
+    {"zh": "乌龟", "pinyin": "wūguī", "en": "turtle"},
+    {"zh": "鸭子", "pinyin": "yāzi", "en": "duck"},
+    {"zh": "你是谁", "pinyin": "nǐ shì shuí", "en": "Who are you?", "kind": "sentence"},
+    {"zh": "我是水豚", "pinyin": "wǒ shì shuǐtún", "en": "I'm a capybara", "kind": "sentence"}
+   ]
+  },
+  {
+   "name": "Ouch!",
+   "moment": "He bumps something and she finds what hurts.",
+   "items": [
+    {"zh": "眼睛", "pinyin": "yǎnjing", "en": "eyes"},
+    {"zh": "鼻子", "pinyin": "bízi", "en": "nose"},
+    {"zh": "耳朵", "pinyin": "ěrduo", "en": "ears"},
+    {"zh": "肚子", "pinyin": "dǔzi", "en": "tummy"},
+    {"zh": "我肚子疼", "pinyin": "wǒ dǔzi téng", "en": "My tummy hurts", "kind": "sentence"}
+   ]
+  },
+  {
+   "name": "My family",
+   "moment": "He meets the family, one person at a time.",
+   "items": [
+    {"zh": "妈妈", "pinyin": "māma", "en": "mom"},
+    {"zh": "爸爸", "pinyin": "bàba", "en": "dad"},
+    {"zh": "姐姐", "pinyin": "jiějie", "en": "big sister"},
+    {"zh": "妹妹", "pinyin": "mèimei", "en": "little sister"},
+    {"zh": "这是我妈妈", "pinyin": "zhè shì wǒ māma", "en": "This is my mom", "kind": "sentence"},
+    {"zh": "我爱你", "pinyin": "wǒ ài nǐ", "en": "I love you", "kind": "sentence"}
+   ],
+   "story": {
+    "name": "Who is it?",
+    "lines": [
+     {"zh": "这是什么？", "pinyin": "zhè shì shénme?", "en": "What's this?"},
+     {"zh": "眼睛好大。", "pinyin": "yǎnjing hǎo dà.", "en": "Such big eyes."},
+     {"zh": "是小猫吗？不是。", "pinyin": "shì xiǎomāo ma? búshì.", "en": "Is it a kitty? No."},
+     {"zh": "是妈妈！", "pinyin": "shì māma!", "en": "It's Mom!"}
+    ],
+    "questions": [
+     {
+      "ask": {"zh": "这是小猫吗？", "pinyin": "zhè shì xiǎomāo ma?", "en": "Is it a kitty?"},
+      "answer": {"zh": "不是", "pinyin": "búshì", "en": "no, it isn't"}
+     },
+     {
+      "ask": {"zh": "这是谁？", "pinyin": "zhè shì shuí?", "en": "Who is it?"},
+      "answer": {"zh": "妈妈", "pinyin": "māma", "en": "mom"}
+     }
+    ]
+   }
+  },
+  {
+   "name": "What do you like to eat?",
+   "moment": "They set the table together.",
+   "items": [
+    {"zh": "香蕉", "pinyin": "xiāngjiāo", "en": "banana"},
+    {"zh": "草莓", "pinyin": "cǎoméi", "en": "strawberry"},
+    {"zh": "米饭", "pinyin": "mǐfàn", "en": "rice"},
+    {"zh": "面条", "pinyin": "miàntiáo", "en": "noodles"},
+    {"zh": "你喜欢吃什么", "pinyin": "nǐ xǐhuan chī shénme", "en": "What do you like to eat?", "kind": "sentence"},
+    {"zh": "我喜欢吃面条", "pinyin": "wǒ xǐhuan chī miàntiáo", "en": "I like to eat noodles", "kind": "sentence"}
+   ]
+  },
+  {
+   "name": "One, two, more!",
+   "moment": "He stacks fruit on his head until it falls.",
+   "items": [
+    {"zh": "一个", "pinyin": "yí gè", "en": "one"},
+    {"zh": "两个", "pinyin": "liǎng gè", "en": "two"},
+    {"zh": "三个", "pinyin": "sān gè", "en": "three"},
+    {"zh": "还要", "pinyin": "háiyào", "en": "more"},
+    {"zh": "我要三个苹果", "pinyin": "wǒ yào sān gè píngguǒ", "en": "I want three apples", "kind": "sentence"}
+   ]
+  },
+  {
+   "name": "Let's move",
+   "moment": "He waits at the start line until she picks the game.",
+   "items": [
+    {"zh": "跑步", "pinyin": "pǎobù", "en": "run"},
+    {"zh": "游泳", "pinyin": "yóuyǒng", "en": "swim"},
+    {"zh": "转圈", "pinyin": "zhuànquān", "en": "spin"},
+    {"zh": "拍手", "pinyin": "pāishǒu", "en": "clap"},
+    {"zh": "我们去游泳", "pinyin": "wǒmen qù yóuyǒng", "en": "Let's go swimming", "kind": "sentence"}
+   ]
+  },
+  {
+   "name": "Where are you?",
+   "moment": "He hides, and she asks until she finds him.",
+   "items": [
+    {"zh": "公园", "pinyin": "gōngyuán", "en": "park"},
+    {"zh": "海边", "pinyin": "hǎibiān", "en": "beach"},
+    {"zh": "学校", "pinyin": "xuéxiào", "en": "school"},
+    {"zh": "你在哪里", "pinyin": "nǐ zài nǎlǐ", "en": "Where are you?", "kind": "sentence"},
+    {"zh": "我在公园", "pinyin": "wǒ zài gōngyuán", "en": "I'm at the park", "kind": "sentence"}
+   ],
+   "story": {
+    "name": "Duck is hiding",
+    "lines": [
+     {"zh": "鸭子，你在哪里？", "pinyin": "yāzi, nǐ zài nǎlǐ?", "en": "Duck, where are you?"},
+     {"zh": "在公园吗？不在。", "pinyin": "zài gōngyuán ma? búzài.", "en": "At the park? No."},
+     {"zh": "鸭子在我家！", "pinyin": "yāzi zài wǒ jiā!", "en": "Duck is at my house!"},
+     {"zh": "鸭子在洗澡。", "pinyin": "yāzi zài xǐzǎo.", "en": "Duck is taking a bath."}
+    ],
+    "questions": [
+     {
+      "ask": {"zh": "鸭子在哪里？", "pinyin": "yāzi zài nǎlǐ?", "en": "Where is Duck?"},
+      "answer": {"zh": "在我家", "pinyin": "zài wǒ jiā", "en": "at my house"}
+     },
+     {
+      "ask": {"zh": "鸭子在吃饭吗？", "pinyin": "yāzi zài chīfàn ma?", "en": "Is Duck eating?"},
+      "answer": {"zh": "在洗澡", "pinyin": "zài xǐzǎo", "en": "taking a bath"}
+     }
+    ]
+   }
+  },
+  {
+   "name": "Look up",
+   "moment": "The sky over his tub changes when she says what she sees.",
+   "items": [
+    {"zh": "太阳", "pinyin": "tàiyáng", "en": "sun"},
+    {"zh": "月亮", "pinyin": "yuèliang", "en": "moon"},
+    {"zh": "星星", "pinyin": "xīngxing", "en": "star"},
+    {"zh": "下雨了", "pinyin": "xiàyǔ le", "en": "It's raining", "kind": "sentence"},
+    {"zh": "我要雨伞", "pinyin": "wǒ yào yǔsǎn", "en": "I want an umbrella", "kind": "sentence"}
+   ]
+  },
+  {
+   "name": "Play with me",
+   "moment": "He can't start the game alone.",
+   "items": [
+    {"zh": "气球", "pinyin": "qìqiú", "en": "balloon"},
+    {"zh": "玩具", "pinyin": "wánjù", "en": "toy"},
+    {"zh": "画画", "pinyin": "huàhuà", "en": "draw"},
+    {"zh": "加油", "pinyin": "jiāyóu", "en": "you can do it"},
+    {"zh": "我们一起玩", "pinyin": "wǒmen yìqǐ wán", "en": "Let's play together", "kind": "sentence"}
+   ]
+  },
+  {
+   "name": "So big, so stinky",
+   "moment": "She describes what floats by in the tub.",
+   "items": [
+    {"zh": "好大", "pinyin": "hǎo dà", "en": "so big"},
+    {"zh": "好小", "pinyin": "hǎo xiǎo", "en": "so small"},
+    {"zh": "好臭", "pinyin": "hǎo chòu", "en": "so stinky"},
+    {"zh": "大象", "pinyin": "dàxiàng", "en": "elephant"},
+    {"zh": "大象好大", "pinyin": "dàxiàng hǎo dà", "en": "The elephant is so big", "kind": "sentence"}
+   ]
+  },
+  {
+   "name": "Party",
+   "moment": "Everyone she has met comes to his birthday.",
+   "items": [
+    {"zh": "朋友", "pinyin": "péngyou", "en": "friend"},
+    {"zh": "蛋糕", "pinyin": "dàngāo", "en": "cake"},
+    {"zh": "水果", "pinyin": "shuǐguǒ", "en": "fruit"},
+    {"zh": "生日快乐", "pinyin": "shēngrì kuàilè", "en": "Happy birthday", "kind": "sentence"},
+    {"zh": "你是我的朋友", "pinyin": "nǐ shì wǒ de péngyou", "en": "You're my friend", "kind": "sentence"}
+   ],
+   "story": {
+    "name": "The birthday",
+    "lines": [
+     {"zh": "下雨了。", "pinyin": "xiàyǔ le.", "en": "It's raining."},
+     {"zh": "朋友来了。", "pinyin": "péngyou lái le.", "en": "Friends have come."},
+     {"zh": "生日快乐！", "pinyin": "shēngrì kuàilè!", "en": "Happy birthday!"},
+     {"zh": "水豚吃三个蛋糕。", "pinyin": "shuǐtún chī sān gè dàngāo.", "en": "Capybara eats three cakes."},
+     {"zh": "我肚子疼！", "pinyin": "wǒ dǔzi téng!", "en": "My tummy hurts!"}
+    ],
+    "questions": [
+     {
+      "ask": {"zh": "谁来了？", "pinyin": "shuí lái le?", "en": "Who came?"},
+      "answer": {"zh": "朋友", "pinyin": "péngyou", "en": "friends"}
+     },
+     {
+      "ask": {"zh": "水豚吃什么？", "pinyin": "shuǐtún chī shénme?", "en": "What does Capybara eat?"},
+      "answer": {"zh": "蛋糕", "pinyin": "dàngāo", "en": "cake"}
+     }
+    ]
+   }
+  }
+ ]
+}

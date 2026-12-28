@@ -1,0 +1,16 @@
+{
+ "about": "The first time he is ever switched on. It plays once, all the way through. A parent can replay it from the settings page. He is never stuck: if she says or does nothing, he tries again twice, then happily carries on.",
+ "scenes": [
+  {"see": "A dark screen. One drip. A single glowing bubble floats up and waits.", "until": "she touches the bubble"},
+  {"see": "Pop! More bubbles rise. Two ears peek out of the water, then two dot eyes. He sees her and ducks back under.", "until": "she touches the water"},
+  {"see": "He bursts up with a splash, dripping and smiling.", "say": ["Lani? Is it really you?", "I have been waiting for you!"]},
+  {"see": "He looks down at himself, turns and grins.", "say": ["I am Lani Junior! You made me.", "You picked my brown fur, my dot eyes, and my great big smile."]},
+  {"see": "He puffs up his chest. The bathroom glows warm.", "say": ["I am a capybara, and I speak Mandarin.", "I am going to teach you!"]},
+  {"see": "He leans in close. The lights dim.", "say": ["Can I tell you a secret?", "I know magic words. When you say them, things happen!", "And whenever you need help, I will say it in English."]},
+  {"see": "His nose glows softly.", "say": ["Are you ready? Touch my nose."], "until": "she touches his nose"},
+  {"see": "He waves a paw like a wand.", "say": ["Here is your first magic word!"]},
+  {"see": "The bathroom melts into a sky full of stars. Silence. Then he looks right at her.", "zh": ["你好！"], "until": "she says 你好"},
+  {"see": "Stars burst into fireworks. He holds out his arms.", "zh": ["抱抱"], "until": "she hugs him to her chest, which he can feel"},
+  {"see": "His heart glows and beats slowly.", "zh": ["谢谢"]}
+ ]
+}
