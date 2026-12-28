@@ -1,0 +1,1496 @@
+{
+ "7254af89fa7b.wav": {
+  "zh": "你好",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "be9fd2592181.wav": {
+  "zh": "抱抱",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "325f23ddfe29.wav": {
+  "zh": "便便",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "9ed051f1dc1e.wav": {
+  "zh": "我要抱抱",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "03ccc83b58bf.wav": {
+  "zh": "苹果",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "cd8e5bcf221a.wav": {
+  "zh": "西瓜",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "b894d558653f.wav": {
+  "zh": "橘子",
+  "words": 2,
+  "tones": false,
+  "ok": false,
+  "heard": [
+   "橘子",
+   "橘子"
+  ],
+  "tones_wanted": "2",
+  "tones_heard": "3"
+ },
+ "2d3979a7addd.wav": {
+  "zh": "谢谢",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "4e60095e50cb.wav": {
+  "zh": "我要苹果",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "76df648d5a9f.wav": {
+  "zh": "吃饭",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "d4e962bf6c26.wav": {
+  "zh": "喝水",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "630f70bbe464.wav": {
+  "zh": "好吃",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "451b698bee26.wav": {
+  "zh": "不要",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "e4b08e5f810f.wav": {
+  "zh": "你要西瓜吗",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "02e803d38d6c.wav": {
+  "zh": "洗澡",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "e3a1704a9d1c.wav": {
+  "zh": "泡泡",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "eb38338cc63d.wav": {
+  "zh": "好热",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "7f76d33f72cf.wav": {
+  "zh": "好冷",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "11cc3be6c265.wav": {
+  "zh": "我要洗澡",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "df8d311b3321.wav": {
+  "zh": "水豚要苹果。",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "959da501a8b2.wav": {
+  "zh": "没有苹果。",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "9cee4659d1b9.wav": {
+  "zh": "有西瓜！",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "4a83827560bb.wav": {
+  "zh": "好吃！",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "39bd48c86e10.wav": {
+  "zh": "水豚要什么？",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "6eea88a97343.wav": {
+  "zh": "西瓜好吃吗？",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "cf70c13218ab.wav": {
+  "zh": "睡觉",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "27cbbd1e356b.wav": {
+  "zh": "晚安",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "fb4cc97c4ed5.wav": {
+  "zh": "再见",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "7f45f132ab03.wav": {
+  "zh": "起床",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "205aeda6805e.wav": {
+  "zh": "我要睡觉",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "31d937e10622.wav": {
+  "zh": "跳舞",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "542dd284ea2c.wav": {
+  "zh": "唱歌",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "0c52b44a3923.wav": {
+  "zh": "勇敢",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "9ce688250141.wav": {
+  "zh": "你会跳舞吗",
+  "words": 2,
+  "tones": false,
+  "ok": false,
+  "heard": [
+   "你会跳舞吗",
+   "你会跳舞吗"
+  ],
+  "tones_wanted": "3443",
+  "tones_heard": "3413"
+ },
+ "36040c8393ea.wav": {
+  "zh": "我会唱歌",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "8ecc085b9e38.wav": {
+  "zh": "开心",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "2d08be98931f.wav": {
+  "zh": "生气",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "123b76aea5c7.wav": {
+  "zh": "难过",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "43424d08bbca.wav": {
+  "zh": "你开心吗",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "b55949806465.wav": {
+  "zh": "我很开心",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "9fef70d55882.wav": {
+  "zh": "红色",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "a0bd87253a9d.wav": {
+  "zh": "蓝色",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "79627d5681dd.wav": {
+  "zh": "黄色",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "f5eea49baef8.wav": {
+  "zh": "绿色",
+  "words": 2,
+  "tones": false,
+  "ok": false,
+  "heard": [
+   "绿色",
+   "绿色"
+  ],
+  "tones_wanted": "44",
+  "tones_heard": "41"
+ },
+ "e249c541e362.wav": {
+  "zh": "我喜欢红色",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "d9cfc1102e6d.wav": {
+  "zh": "你喜欢什么颜色",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "837411084b96.wav": {
+  "zh": "水豚很难过。",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "403913b1c15f.wav": {
+  "zh": "你会跳舞吗？",
+  "words": 2,
+  "tones": false,
+  "ok": false,
+  "heard": [
+   "你会跳舞吗",
+   "你会跳舞吗"
+  ],
+  "tones_wanted": "3443",
+  "tones_heard": "3413"
+ },
+ "1be85b1be06d.wav": {
+  "zh": "我会跳舞！",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "c34ca34005b4.wav": {
+  "zh": "水豚很开心。",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "1985cfe330cd.wav": {
+  "zh": "水豚会跳舞吗？",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "b378767a9c30.wav": {
+  "zh": "会",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "de1be211ed0b.wav": {
+  "zh": "水豚开心吗？",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "892bf95c130e.wav": {
+  "zh": "很开心",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "7f8888ec68f3.wav": {
+  "zh": "小狗",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "81c44192c483.wav": {
+  "zh": "小猫",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "2454608cc22b.wav": {
+  "zh": "兔子",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "c5a3c9a321af.wav": {
+  "zh": "小鸟",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "65b360678caa.wav": {
+  "zh": "这是什么",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "8b475861536a.wav": {
+  "zh": "这是小狗",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "5b4b63240331.wav": {
+  "zh": "水豚",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "973369666dd8.wav": {
+  "zh": "乌龟",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "38553f497748.wav": {
+  "zh": "鸭子",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "76a440f3ae79.wav": {
+  "zh": "你是谁",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "064a8c1d4463.wav": {
+  "zh": "我是水豚",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "7329ca775c2d.wav": {
+  "zh": "眼睛",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "f1276a41f9cd.wav": {
+  "zh": "鼻子",
+  "words": 2,
+  "tones": false,
+  "ok": false,
+  "heard": [
+   "鼻子",
+   "鼻子"
+  ],
+  "tones_wanted": "2",
+  "tones_heard": "414"
+ },
+ "61d5dfa974bf.wav": {
+  "zh": "耳朵",
+  "words": 2,
+  "tones": false,
+  "ok": false,
+  "heard": [
+   "耳朵",
+   "耳朵"
+  ],
+  "tones_wanted": "33",
+  "tones_heard": "41"
+ },
+ "60ee8ddac5d3.wav": {
+  "zh": "肚子",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "ecbc288acc27.wav": {
+  "zh": "我肚子疼",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "ac4fae2a9dc7.wav": {
+  "zh": "妈妈",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "62b5ff24f8d2.wav": {
+  "zh": "爸爸",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "b087d0256fa8.wav": {
+  "zh": "姐姐",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "61c77b95dc48.wav": {
+  "zh": "妹妹",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "2d610dd6a629.wav": {
+  "zh": "这是我妈妈",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "b3db7e6d43ad.wav": {
+  "zh": "我爱你",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "da2067f2c323.wav": {
+  "zh": "这是什么？",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "e705df9acada.wav": {
+  "zh": "眼睛好大。",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "8ce18c2228c2.wav": {
+  "zh": "是小猫吗？不是。",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "1afff4c0a844.wav": {
+  "zh": "是妈妈！",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "ecd9d12474c4.wav": {
+  "zh": "这是小猫吗？",
+  "words": 2,
+  "tones": false,
+  "ok": false,
+  "heard": [
+   "这是小猫吗",
+   "这是小猫吗"
+  ],
+  "tones_wanted": "4431",
+  "tones_heard": "44311"
+ },
+ "a63770598cb6.wav": {
+  "zh": "不是",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "b4cd030ee7ef.wav": {
+  "zh": "这是谁？",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "b6f16f8e0c34.wav": {
+  "zh": "香蕉",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "4cba17d87c59.wav": {
+  "zh": "草莓",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "f5480e135b2d.wav": {
+  "zh": "米饭",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "ba869a527d33.wav": {
+  "zh": "面条",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "7df1ccb539d6.wav": {
+  "zh": "你喜欢吃什么",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "aa36d95cacbc.wav": {
+  "zh": "我喜欢吃面条",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "872589f55651.wav": {
+  "zh": "一个",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "6494aa01ab4b.wav": {
+  "zh": "两个",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "a05205b2d7b3.wav": {
+  "zh": "三个",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "d995fd29220a.wav": {
+  "zh": "还要",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "4f7823aefae6.wav": {
+  "zh": "我要三个苹果",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "48609549efd3.wav": {
+  "zh": "跑步",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "e18ce64d6c7f.wav": {
+  "zh": "游泳",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "51bf5dcb8382.wav": {
+  "zh": "转圈",
+  "words": 2,
+  "tones": false,
+  "ok": false,
+  "heard": [
+   "转圈",
+   "转圈"
+  ],
+  "tones_wanted": "41",
+  "tones_heard": "31"
+ },
+ "a231e94e5f9a.wav": {
+  "zh": "拍手",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "87225c7373cf.wav": {
+  "zh": "我们去游泳",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "533a20b8c67f.wav": {
+  "zh": "公园",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "65301ca846d1.wav": {
+  "zh": "海边",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "e3d6f4af4979.wav": {
+  "zh": "学校",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "5cb44a1b5e98.wav": {
+  "zh": "你在哪里",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "b8faa60849d0.wav": {
+  "zh": "我在公园",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "4c1a43775509.wav": {
+  "zh": "鸭子，你在哪里？",
+  "words": 2,
+  "tones": false,
+  "ok": false,
+  "heard": [
+   "鸭子你在哪里",
+   "鸭子你在哪里"
+  ],
+  "tones_wanted": "13433",
+  "tones_heard": "43433"
+ },
+ "95f83d4bc4cf.wav": {
+  "zh": "在公园吗？不在。",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "78303602d1d5.wav": {
+  "zh": "鸭子在我家！",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "c5794f4e6bd6.wav": {
+  "zh": "鸭子在洗澡。",
+  "words": 2,
+  "tones": false,
+  "ok": false,
+  "heard": [
+   "鸭子在洗澡",
+   "鸭子在洗澡"
+  ],
+  "tones_wanted": "1433",
+  "tones_heard": "14433"
+ },
+ "d81cb533c738.wav": {
+  "zh": "鸭子在哪里？",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "68d4df16df9c.wav": {
+  "zh": "在我家",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "e7f76ee89cd8.wav": {
+  "zh": "鸭子在吃饭吗？",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "e7ea0b2790e0.wav": {
+  "zh": "在洗澡",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "d03fff23a48b.wav": {
+  "zh": "太阳",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "c56472c78cde.wav": {
+  "zh": "月亮",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "8e6732754f01.wav": {
+  "zh": "星星",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "48a27dd2fd82.wav": {
+  "zh": "下雨了",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "9f9882334f90.wav": {
+  "zh": "我要雨伞",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "967c8afe1f05.wav": {
+  "zh": "气球",
+  "words": 2,
+  "tones": false,
+  "ok": false,
+  "heard": [
+   "气球",
+   "气球"
+  ],
+  "tones_wanted": "42",
+  "tones_heard": "12"
+ },
+ "44361c055449.wav": {
+  "zh": "玩具",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "ace7662bc65b.wav": {
+  "zh": "画画",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "53b79b94f102.wav": {
+  "zh": "加油",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "0c2102c58556.wav": {
+  "zh": "我们一起玩",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "b585621429d8.wav": {
+  "zh": "好大",
+  "words": 1,
+  "tones": false,
+  "ok": false,
+  "heard": [
+   "好大",
+   "好的"
+  ],
+  "tones_wanted": "34",
+  "tones_heard": "3"
+ },
+ "ee61f79c2b2e.wav": {
+  "zh": "好小",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "61e545853158.wav": {
+  "zh": "好臭",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "66c5487053f8.wav": {
+  "zh": "大象",
+  "words": 1,
+  "tones": true,
+  "ok": false,
+  "heard": [
+   "大象",
+   "大小"
+  ],
+  "tones_wanted": "44",
+  "tones_heard": "44"
+ },
+ "6abee1a7f043.wav": {
+  "zh": "大象好大",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "7ab1c2464ef4.wav": {
+  "zh": "朋友",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "237600b634b4.wav": {
+  "zh": "蛋糕",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "1043e7b04e18.wav": {
+  "zh": "水果",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "3c16a3fe3115.wav": {
+  "zh": "生日快乐",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "c10f624cfaeb.wav": {
+  "zh": "你是我的朋友",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "fc8d5abea678.wav": {
+  "zh": "下雨了。",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "e4c5cc669108.wav": {
+  "zh": "朋友来了。",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "ab40a317e4b2.wav": {
+  "zh": "生日快乐！",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "0f91218c5fbd.wav": {
+  "zh": "水豚吃三个蛋糕。",
+  "words": 1,
+  "tones": true,
+  "ok": false,
+  "heard": [
+   "水豚吃三的蛋糕",
+   "水豚吃三个蛋糕"
+  ],
+  "tones_wanted": "3211441",
+  "tones_heard": "3211441"
+ },
+ "60ca6bcbcb11.wav": {
+  "zh": "我肚子疼！",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "30a061f81cb8.wav": {
+  "zh": "谁来了？",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "98f171f44b8c.wav": {
+  "zh": "水豚吃什么？",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "80ee264e29bf.wav": {
+  "zh": "你好！",
+  "words": 2,
+  "tones": true,
+  "ok": true
+ },
+ "1a87104e3590.wav": {
+  "line": "Lani? Is it really you?",
+  "ok": true,
+  "heard_en": "lo me is it really you"
+ },
+ "ad654bf72f8a.wav": {
+  "line": "I have been waiting for you!",
+  "ok": true,
+  "heard_en": "i have been waiting for you"
+ },
+ "a064a23bb914.wav": {
+  "line": "I am Lani Junior! You made me.",
+  "ok": true,
+  "heard_en": "i am loni ya you made me"
+ },
+ "3126acf67f49.wav": {
+  "line": "You picked my brown fur, my dot eyes, and my great big smile.",
+  "ok": true,
+  "heard_en": "you pick my brown fur my dark eyes and my great big smile"
+ },
+ "1da8ffea92c9.wav": {
+  "line": "I am a capybara, and I speak Mandarin.",
+  "ok": true,
+  "heard_en": "i am a cap barra and i speak mandarin"
+ },
+ "84cf1209cca0.wav": {
+  "line": "I am going to teach you!",
+  "ok": true,
+  "heard_en": "im going to teach you"
+ },
+ "c432b4d9973c.wav": {
+  "line": "Can I tell you a secret?",
+  "ok": true,
+  "heard_en": "can i tell you secret"
+ },
+ "afee34ee7314.wav": {
+  "line": "I know magic words. When you say them, things happen!",
+  "ok": true,
+  "heard_en": "i know magic words when you sit down things happen"
+ },
+ "21c23e027598.wav": {
+  "line": "And whenever you need help, I will say it in English.",
+  "ok": true,
+  "heard_en": "and whenever you need help i will say it in english"
+ },
+ "18ea11e82144.wav": {
+  "line": "Are you ready? Touch my nose.",
+  "ok": true,
+  "heard_en": "are you ready touch my nose"
+ },
+ "bb15ee4c36a5.wav": {
+  "line": "Here is your first magic word!",
+  "ok": true,
+  "heard_en": "here is your first magic work"
+ },
+ "8d8d962323bf.wav": {
+  "line": "hello",
+  "ok": true,
+  "heard_en": "hello"
+ },
+ "3b67ad4c7d25.wav": {
+  "line": "hug",
+  "ok": true,
+  "heard_en": "hug"
+ },
+ "e567d406c98d.wav": {
+  "line": "poop",
+  "ok": false,
+  "heard_en": "pope"
+ },
+ "59b675c59e41.wav": {
+  "line": "I want a hug",
+  "ok": true,
+  "heard_en": "i want hug"
+ },
+ "e083fd9fcb32.wav": {
+  "line": "apple",
+  "ok": true,
+  "heard_en": "apple"
+ },
+ "bae8e6d34d79.wav": {
+  "line": "watermelon",
+  "ok": true,
+  "heard_en": "watermelon"
+ },
+ "0e1ee3ecb4b2.wav": {
+  "line": "tangerine",
+  "ok": true,
+  "heard_en": "tangerine"
+ },
+ "7f5848a771b2.wav": {
+  "line": "thank you",
+  "ok": true,
+  "heard_en": "thank you"
+ },
+ "b793724e9354.wav": {
+  "line": "I want an apple",
+  "ok": true,
+  "heard_en": "i want an apple"
+ },
+ "7e5be760148a.wav": {
+  "line": "eat",
+  "ok": true,
+  "heard_en": "eat"
+ },
+ "2de2f4c25b21.wav": {
+  "line": "drink water",
+  "ok": true,
+  "heard_en": "drink water"
+ },
+ "95aeb57f26fe.wav": {
+  "line": "yummy",
+  "ok": true,
+  "heard_en": "yummy"
+ },
+ "c8d1f614cefd.wav": {
+  "line": "don't want it",
+  "ok": true,
+  "heard_en": "don't want it"
+ },
+ "fec3da0b8b0f.wav": {
+  "line": "Do you want watermelon?",
+  "ok": true,
+  "heard_en": "do you want watermelon"
+ },
+ "b3095f1c7ab4.wav": {
+  "line": "take a bath",
+  "ok": true,
+  "heard_en": "take a bath"
+ },
+ "761cf7ee6f55.wav": {
+  "line": "bubbles",
+  "ok": false,
+  "heard_en": "bus"
+ },
+ "a1d8c010cad5.wav": {
+  "line": "so hot",
+  "ok": true,
+  "heard_en": "so hot"
+ },
+ "d8ada18ecd5c.wav": {
+  "line": "so cold",
+  "ok": false,
+  "heard_en": "so called"
+ },
+ "5a51dff3759c.wav": {
+  "line": "I want a bath",
+  "ok": true,
+  "heard_en": "i want a bath"
+ },
+ "e4e1f4cd5562.wav": {
+  "line": "sleep",
+  "ok": true,
+  "heard_en": "sleep"
+ },
+ "e87c60d4422f.wav": {
+  "line": "good night",
+  "ok": true,
+  "heard_en": "good night"
+ },
+ "3354ec833474.wav": {
+  "line": "bye",
+  "ok": false,
+  "heard_en": "ba"
+ },
+ "01b4d7efba88.wav": {
+  "line": "get up",
+  "ok": true,
+  "heard_en": "get up"
+ },
+ "b9fb06d0d40a.wav": {
+  "line": "I want to sleep",
+  "ok": true,
+  "heard_en": "i want to sleep"
+ },
+ "a10ff0cde1ba.wav": {
+  "line": "dance",
+  "ok": true,
+  "heard_en": "dance"
+ },
+ "ce5244655b7c.wav": {
+  "line": "sing",
+  "ok": true,
+  "heard_en": "sin"
+ },
+ "e0625a9058e9.wav": {
+  "line": "brave",
+  "ok": false,
+  "heard_en": "brithe"
+ },
+ "7dbbe06a81fb.wav": {
+  "line": "Can you dance?",
+  "ok": true,
+  "heard_en": "can you dance"
+ },
+ "a13627807d7b.wav": {
+  "line": "I can sing",
+  "ok": true,
+  "heard_en": "i can sing"
+ },
+ "132907dfb605.wav": {
+  "line": "happy",
+  "ok": true,
+  "heard_en": "happy"
+ },
+ "0cfdcbfe60ba.wav": {
+  "line": "angry",
+  "ok": true,
+  "heard_en": "angry"
+ },
+ "dff3acac4b2b.wav": {
+  "line": "sad",
+  "ok": true,
+  "heard_en": "sad"
+ },
+ "ddcbc122cc3e.wav": {
+  "line": "Are you happy?",
+  "ok": true,
+  "heard_en": "are you happy"
+ },
+ "b1340ce8d131.wav": {
+  "line": "I'm happy",
+  "ok": true,
+  "heard_en": "i'm happy"
+ },
+ "83f0c5a7d646.wav": {
+  "line": "red",
+  "ok": false,
+  "heard_en": "lad"
+ },
+ "c5e623c5cbe1.wav": {
+  "line": "blue",
+  "ok": false,
+  "heard_en": "bl"
+ },
+ "5eb0785b95c6.wav": {
+  "line": "yellow",
+  "ok": true,
+  "heard_en": "yellow"
+ },
+ "c14b76befb6a.wav": {
+  "line": "green",
+  "ok": true,
+  "heard_en": "green"
+ },
+ "75bbadf4964a.wav": {
+  "line": "I like red",
+  "ok": true,
+  "heard_en": "i like red"
+ },
+ "be423e29860c.wav": {
+  "line": "What color do you like?",
+  "ok": true,
+  "heard_en": "what color do you like"
+ },
+ "122c19e6a38d.wav": {
+  "line": "puppy",
+  "ok": true,
+  "heard_en": "puppy"
+ },
+ "357134e636c0.wav": {
+  "line": "kitty",
+  "ok": false,
+  "heard_en": "pity"
+ },
+ "d9eb20e11b1f.wav": {
+  "line": "bunny",
+  "ok": true,
+  "heard_en": "bunny"
+ },
+ "cb8091138ed1.wav": {
+  "line": "little bird",
+  "ok": true,
+  "heard_en": "little bird"
+ },
+ "9c1dc87ce21a.wav": {
+  "line": "What's this?",
+  "ok": true,
+  "heard_en": "what's this"
+ },
+ "9f30e65d5282.wav": {
+  "line": "This is a puppy",
+  "ok": true,
+  "heard_en": "this is a puppy"
+ },
+ "56ec397dd0c0.wav": {
+  "line": "capybara",
+  "ok": false,
+  "heard_en": "coy bara"
+ },
+ "beb5a33f7458.wav": {
+  "line": "turtle",
+  "ok": true,
+  "heard_en": "turtle"
+ },
+ "c82ffdc6f31d.wav": {
+  "line": "duck",
+  "ok": true,
+  "heard_en": "duck"
+ },
+ "23ee68cb0481.wav": {
+  "line": "Who are you?",
+  "ok": true,
+  "heard_en": "who are you"
+ },
+ "e90fdf900e6e.wav": {
+  "line": "I'm a capybara",
+  "ok": true,
+  "heard_en": "i'm a copy barra"
+ },
+ "33d63642a1da.wav": {
+  "line": "eyes",
+  "ok": false,
+  "heard_en": "us"
+ },
+ "5915c842ebe5.wav": {
+  "line": "nose",
+  "ok": false,
+  "heard_en": "n"
+ },
+ "faad28282dc2.wav": {
+  "line": "ears",
+  "ok": false,
+  "heard_en": "yes"
+ },
+ "f223e49a3017.wav": {
+  "line": "tummy",
+  "ok": false,
+  "heard_en": "tmy"
+ },
+ "c70d0a4706c3.wav": {
+  "line": "My tummy hurts",
+  "ok": true,
+  "heard_en": "my tummy hurts"
+ },
+ "0af79f41d60d.wav": {
+  "line": "mom",
+  "ok": true,
+  "heard_en": "mom"
+ },
+ "6fc526468cea.wav": {
+  "line": "dad",
+  "ok": false,
+  "heard_en": "db"
+ },
+ "b690ebe8b39a.wav": {
+  "line": "big sister",
+  "ok": true,
+  "heard_en": "baig sister"
+ },
+ "30d065c8c053.wav": {
+  "line": "little sister",
+  "ok": true,
+  "heard_en": "little sister"
+ },
+ "a7c34e82b475.wav": {
+  "line": "This is my mom",
+  "ok": true,
+  "heard_en": "this is my mom"
+ },
+ "39c2b4c46c25.wav": {
+  "line": "I love you",
+  "ok": true,
+  "heard_en": "i love you"
+ },
+ "8ba7e6ab5341.wav": {
+  "line": "banana",
+  "ok": true,
+  "heard_en": "banana"
+ },
+ "0cfa560dff65.wav": {
+  "line": "strawberry",
+  "ok": true,
+  "heard_en": "strawberry"
+ },
+ "755c4b2be694.wav": {
+  "line": "rice",
+  "ok": false,
+  "heard_en": "less"
+ },
+ "4e2ebd2bfd3a.wav": {
+  "line": "noodles",
+  "ok": true,
+  "heard_en": "noodles"
+ },
+ "71d000da0a23.wav": {
+  "line": "What do you like to eat?",
+  "ok": true,
+  "heard_en": "what do you like to eat"
+ },
+ "56670a1d44c2.wav": {
+  "line": "I like to eat noodles",
+  "ok": true,
+  "heard_en": "i like to eat noodles"
+ },
+ "8977f264e4d8.wav": {
+  "line": "one",
+  "ok": true,
+  "heard_en": "one"
+ },
+ "1de98bbc46c7.wav": {
+  "line": "two",
+  "ok": true,
+  "heard_en": "wo"
+ },
+ "7f610dbe327f.wav": {
+  "line": "three",
+  "ok": false,
+  "heard_en": "3"
+ },
+ "d872dcfb1abe.wav": {
+  "line": "more",
+  "ok": true,
+  "heard_en": "more"
+ },
+ "3ca471df5214.wav": {
+  "line": "I want three apples",
+  "ok": true,
+  "heard_en": "i want free apples"
+ },
+ "c5ff0850dfd8.wav": {
+  "line": "run",
+  "ok": true,
+  "heard_en": "run"
+ },
+ "07f2ff546d0c.wav": {
+  "line": "swim",
+  "ok": false,
+  "heard_en": "slim"
+ },
+ "3df3065d00aa.wav": {
+  "line": "spin",
+  "ok": true,
+  "heard_en": "spinin"
+ },
+ "442e1368b788.wav": {
+  "line": "clap",
+  "ok": false,
+  "heard_en": "club"
+ },
+ "44df50b27bb7.wav": {
+  "line": "Let's go swimming",
+  "ok": true,
+  "heard_en": "let's go swimming"
+ },
+ "7e413e37c8bc.wav": {
+  "line": "park",
+  "ok": true,
+  "heard_en": "park"
+ },
+ "9ab3ff9f94d9.wav": {
+  "line": "beach",
+  "ok": true,
+  "heard_en": "beach"
+ },
+ "661df33ec8f2.wav": {
+  "line": "school",
+  "ok": true,
+  "heard_en": "school"
+ },
+ "f08892877e1c.wav": {
+  "line": "Where are you?",
+  "ok": true,
+  "heard_en": "why are you"
+ },
+ "c1fa79916457.wav": {
+  "line": "I'm at the park",
+  "ok": true,
+  "heard_en": "i'm at the park"
+ },
+ "fcbc61b94953.wav": {
+  "line": "sun",
+  "ok": false,
+  "heard_en": "s"
+ },
+ "df49b3bf134c.wav": {
+  "line": "moon",
+  "ok": true,
+  "heard_en": "moon"
+ },
+ "e87ba7f486fd.wav": {
+  "line": "star",
+  "ok": true,
+  "heard_en": "star"
+ },
+ "405d076253bf.wav": {
+  "line": "It's raining",
+  "ok": false,
+  "heard_en": "israian"
+ },
+ "3f6439bb1385.wav": {
+  "line": "I want an umbrella",
+  "ok": true,
+  "heard_en": "i want an umbrella"
+ },
+ "64cb41a59607.wav": {
+  "line": "balloon",
+  "ok": true,
+  "heard_en": "balloon"
+ },
+ "07e87e4d973b.wav": {
+  "line": "toy",
+  "ok": false,
+  "heard_en": "top"
+ },
+ "5dbee8aee03f.wav": {
+  "line": "draw",
+  "ok": true,
+  "heard_en": "draw"
+ },
+ "711f1f211c11.wav": {
+  "line": "you can do it",
+  "ok": true,
+  "heard_en": "you can do it"
+ },
+ "86b8a364a9d1.wav": {
+  "line": "Let's play together",
+  "ok": true,
+  "heard_en": "let's play together"
+ },
+ "2b2c64a407cd.wav": {
+  "line": "so big",
+  "ok": true,
+  "heard_en": "so big"
+ },
+ "7f8d30be3c81.wav": {
+  "line": "so small",
+  "ok": true,
+  "heard_en": "so small"
+ },
+ "9ea622634247.wav": {
+  "line": "so stinky",
+  "ok": true,
+  "heard_en": "so stinky"
+ },
+ "06823739a79b.wav": {
+  "line": "elephant",
+  "ok": true,
+  "heard_en": "elephant"
+ },
+ "f2038e15731d.wav": {
+  "line": "The elephant is so big",
+  "ok": true,
+  "heard_en": "the elephant is so big"
+ },
+ "3230428a0cb4.wav": {
+  "line": "friend",
+  "ok": true,
+  "heard_en": "friend"
+ },
+ "e52bd47316d9.wav": {
+  "line": "cake",
+  "ok": true,
+  "heard_en": "cake"
+ },
+ "9e7340417a71.wav": {
+  "line": "fruit",
+  "ok": true,
+  "heard_en": "fruit"
+ },
+ "9673bccc866a.wav": {
+  "line": "Happy birthday",
+  "ok": true,
+  "heard_en": "happy birthday"
+ },
+ "9696a32e4588.wav": {
+  "line": "You're my friend",
+  "ok": true,
+  "heard_en": "you're my friend"
+ }
+}
