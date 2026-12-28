@@ -8,7 +8,7 @@ He runs on a Waveshare ESP32-S3-Touch-AMOLED-1.75C. Everything he needs for a le
 
 | Folder | What it holds |
 |---|---|
-| `content/` | The lessons (`lessons.json`), his first hello (`hello.json`) and which voice to use (`voice.json`) |
+| `content/` | The lessons (`lessons.json`), his first hello (`hello.json`), his daily routine (`daily-life.json`) and which voice to use (`voice.json`) |
 | `clips/` | One recording per word or sentence, plus `grades.json` |
 | `tools/` | Make clips, grade them, build the listening page |
 | `page/` | The listening page |

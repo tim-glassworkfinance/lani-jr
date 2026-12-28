@@ -1,0 +1,17 @@
+{
+ "about": "How his days go. Mood changes through the day and always recovers. Growth (words, places, tricks) only goes up. He never dies, gets sick or makes her feel guilty.",
+ "play": {"yawns_after_minutes": 15, "falls_asleep_after_minutes": 20, "nap_minutes": 60},
+ "night": {"bedtime": "21:00", "wakes": "07:00"},
+ "quiet_times": "Set on the device by a parent, never saved in this repo. He naps through them.",
+ "day": [
+  {"when": "morning", "wants": "food", "example": "我要苹果"},
+  {"when": "afternoon", "wants": "a bath or a game", "example": "我要洗澡"},
+  {"when": "evening", "wants": "to go to sleep", "example": "晚安"}
+ ],
+ "away": [
+  {"days": 1, "he": "is extra hungry and excited to see her"},
+  {"days": 2, "he": "is napping in the tub and wakes with a big stretch"},
+  {"days": 7, "he": "is hibernating under bubbles until she says 你好, then is thrilled"}
+ ],
+ "after_time_away": "He starts with the words she is most likely to have forgotten."
+}
